@@ -15,4 +15,20 @@ Gets operating system, initialises %config which store settings. and sets workin
 ### Set up directory `setupDirectory();`
 sets up a working directory if it does not exist, and cds into that directory.
 
+### Set up user's github account `setupGithub();`     
 
+### Set up fork `makeFork();`
+
+### Clone `clone();`
+
+### Setup Upstreeam `addUpstream();`
+
+### Fetch upstream `fetchUpstream();`  
+
+### Get Challenges  `getChallenges();`  
+
+### Get branches, set up new branch `getBranches();`
+
+### Ready to Add `readyToAdd();`
+
+### Save data `saveConfig();`
