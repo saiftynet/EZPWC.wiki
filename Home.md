@@ -23,18 +23,24 @@ Once the account is setup, the user's github is examined to see if a fork has be
 
 ### Clone `clone();`
 A git clone is made in the working directory if one does not already exist.
+This contains all files in the fork, and is the local image of the fork
 
 ### Setup Upstream `addUpstream();`
 Subsequent runs requires syncing with the master. So identify that upstream has been set up...
 
 ### Fetch upstream `fetchUpstream();`
-...and fetch the upstream
+...and fetch the upstream changes, updating the local clone.
 
 ### Get Challenges  `getChallenges();`  
 This loads the blog and tries to find the challenges.  The home page contains a link to the latest set of challenges.  From this we get the "current week" number. The blog is loaded, and the tasks appear to be in consistent locations.  The tasks are loaded.
 
 ### Get branches, set up new branch `getBranches();`
+Modifying the clones are done in a "branch", to be subsequently merged upstream
 
+### Ready to Code  `readyToCode();`
+This offers a opportunity to create code.  The challenges are submitted as files into a folder, for our purposes it is challenge-<challenge-week>/<username>/<coding-language>/ch-<1or2>.<extension>.  A couple of prompts allow the user to select what he/she want sot work on, a file is created pre-populated with a shebang line and the commented summary of the tasks to be attempted.  The file is then opened in the default editor
+
+### Ready to Test  `readyToTest();`
 
 ### Ready to Add `readyToAdd();`
 
