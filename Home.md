@@ -43,7 +43,8 @@ This offers a opportunity to create code.  The challenges are submitted as files
 
 
 ### Ready to Test  `readyToTest();`
-![Screenshot2](https://github.com/saiftynet/EZPWC/blob/master/EZPWC%20testing%20code.png)
+This temporarily `chdirs`  to the relevant code folder uses a `system("<interpreter> <codeFile> <parameters>")` to execute the file, to allow the user to test that the code being submitted works as expected, prior to submission. 
+![Screenshot2](https://github.com/saiftynet/EZPWC/blob/master/.images/EZPWC%20testing%20code.png)
 
 ### Ready to Add `readyToAdd();`
 
