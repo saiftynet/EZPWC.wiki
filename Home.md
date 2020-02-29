@@ -43,6 +43,7 @@ This offers a opportunity to create code.  The challenges are submitted as files
 
 
 ### Ready to Test  `readyToTest();`
+![Screenshot2](https://github.com/saiftynet/EZPWC/blob/master/EZPWC%20testing%20code.png)
 
 ### Ready to Add `readyToAdd();`
 
