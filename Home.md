@@ -40,7 +40,7 @@ Modifying the clones are done in a "branch", to be subsequently merged upstream
 
 ### Ready to Code  `readyToCode();`
 This offers a opportunity to create code.  The challenges are submitted as files into a folder, for our purposes it is challenge-<challenge-week>/<username>/<coding-language>/ch-<1or2>.<extension>.  A couple of prompts allow the user to select what he/she want sot work on, a file is created pre-populated with a shebang line and the commented summary of the tasks to be attempted.  The file is then opened in the default editor.
-![Screenshot2](https://github.com/saiftynet/EZPWC/blob/master/EZPWC%20editing%20code.png)
+![Screenshot2](https://github.com/saiftynet/EZPWC/blob/master/.images/EZPWC%20editing%20code.png)
 
 
 ### Ready to Test  `readyToTest();`
