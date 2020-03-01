@@ -30,6 +30,7 @@ Subsequent runs requires syncing with the master. So identify that upstream has 
 
 ### Fetch upstream `fetchUpstream();`
 ...and fetch the upstream changes, updating the local clone.
+![Upstream](https://github.com/saiftynet/EZPWC/blob/master/.images/EZPWC%20Fetching%20upstream.png)
 
 ### Get Challenges  `getChallenges();`  
 This loads the blog and tries to find the challenges.  The home page contains a link to the latest set of challenges.  From this we get the "current week" number. The blog is loaded, and the tasks appear to be in consistent locations.  The tasks are loaded.
